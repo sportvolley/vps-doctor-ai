@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "metrics": {
+    "cpu_count": 1,
+    "load_1m": 0.2,
+    "memory_total_mib": 1024,
+    "memory_available_mib": 512,
+    "memory_available_percent": 50,
+    "swap_used_mib": 20,
+    "root_used_percent": 40,
+    "root_free_mib": 4500,
+    "uptime_seconds": 1200,
+    "failed_units": 0,
+    "cached_apt_updates": 0
+  },
+  "flags": {
+    "reboot_required": false,
+    "ssh_password_auth": false,
+    "ssh_root_password": false,
+    "fail2ban_active": true,
+    "ufw_active": true
+  }
+}
